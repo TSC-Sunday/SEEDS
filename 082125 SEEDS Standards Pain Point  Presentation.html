@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEEDS Standards Committee: Pain Points Analysis</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            overflow: hidden;
+        }
+
+        .presentation-container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .slide {
+            display: none;
+            padding: 40px;
+            background: white;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            flex: 1;
+            overflow-y: auto;
+        }
+
+        .slide.active {
+            display: block;
+        }
+
+        .slide h1 {
+            color: #4a5568;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+
+        .slide h2 {
+            color: #2d3748;
+            margin: 25px 0 15px 0;
+            font-size: 1.8em;
+        }
+
+        .slide h3 {
+            color: #4a5568;
+            margin: 20px 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        tr:hover {
+            background-color: #f7fafc;
+        }
+
+        .priority-high {
+            background-color: #fed7d7;
+            color: #c53030;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.8em;
+        }
+
+        .priority-med {
+            background-color: #feebc8;
+            color: #dd6b20;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.8em;
+        }
+
+        .navigation {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 15px;
+            z-index: 1000;
+        }
+
+        .nav-btn {
+            padding: 12px 24px;
+            background: rgba(255,255,255,0.9);
+            border: 2px solid #667eea;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            color: #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .nav-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .slide-counter {
+            position: fixed;
+            top: 30px;
+            right: 30px;
+            background: rgba(255,255,255,0.9);
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+            color: #4a5568;
+        }
+
+        .summary-box {
+            background: linear-gradient(135deg, #e6fffa, #b2f5ea);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #38b2ac;
+        }
+
+        .highlight-stat {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin: 10px 0;
+            padding: 8px 15px;
+            background: #f7fafc;
+            border-left: 4px solid #667eea;
+            border-radius: 4px;
+        }
+
+        .stakeholder-icon {
+            font-size: 1.5em;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation-container">
+        <div class="slide-counter">
+            <span id="current-slide">1</span> / <span id="total-slides">10</span>
+        </div>
+
+        <!-- Slide 1: Title -->
+        <div class="slide active">
+            <h1>🌱 SEEDS Standards Committee</h1>
+            <h2>Pain Points Analysis & Working Group Assignment</h2>
+            
+            <div class="summary-box">
+                <div class="highlight-stat">35+ Pain Points Identified</div>
+                <p style="text-align: center; font-size: 1.2em; margin-top: 10px;">Across 7 stakeholder categories</p>
+            </div>
+
+            <h3>Meeting Context:</h3>
+            <ul>
+                <li>📅 Based on <a href="#" onclick="alert('This could link to meeting minutes document')" style="color: #667eea; text-decoration: underline;">July 17, 2025 committee meeting</a></li>
+                <li>👥 Stakeholder feedback compilation</li>
+                <li>🎯 Working group assignment preparation</li>
+                <li>⚖️ Board approval process alignment</li>
+            </ul>
+
+            <h3>Today's Goals:</h3>
+            <ul>
+                <li>📊 Review organized pain points analysis</li>
+                <li>🏆 Confirm priority assignments</li>
+                <li>👥 Assign working groups</li>
+                <li>📋 Establish timeline for next steps</li>
+            </ul>
+
+            <h3>📎 Quick Links:</h3>
+            <ul>
+                <li><a href="https://www.seedsethics.org" target="_blank" style="color: #667eea; text-decoration: underline;">🌐 SEEDS Website</a></li>
+                <li><a href="https://docs.google.com/document/d/1HJirHXuk3x8XBG-b0wE8l8ZEIC6m2X2OnVnqP4JTdJE/edit?usp=sharing" target="_blank" style="color: #667eea; text-decoration: underline;">📋 Today's Agenda</a></li>
+                <li><a href="https://docs.google.com/spreadsheets/d/17iD9ee3486r1b42fGJ3t_J2aAwpaFPLuruoLjQXW_l8/edit?usp=sharing" target="_blank" style="color: #667eea; text-decoration: underline;">📊 Project Tracker</a></li>
+            </ul>
+        </div>
+
+        <!-- NEW SLIDE 2: Eisenhower Matrix Example -->
+        <div class="slide">
+            <h1>📊 Working Group Assignment: Prioritization Exercise</h1>
+            <h3>Each Working Group Will Use This Framework to Prioritize Their Pain Points</h3>
+            
+            <h2>Example: Eisenhower Matrix Template</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 20px; height: 400px; margin: 30px 0;">
+                
+                <!-- Quadrant 1: Important & Urgent -->
+                <div style="background: linear-gradient(135deg, #fed7d7, #fc8181); padding: 20px; border-radius: 15px; border: 3px solid #c53030; display: flex; flex-direction: column; justify-content: center; text-align: center;">
+                    <h3 style="color: #742a2a; margin: 0 0 10px 0; font-size: 1.3em;">🔥 DO FIRST</h3>
+                    <h4 style="color: #742a2a; margin: 0 0 15px 0;">Important + Urgent</h4>
+                    <p style="font-size: 0.9em; color: #742a2a; margin: 0;"><em>Crisis situations</em></p>
+                    <p style="font-size: 0.9em; color: #742a2a; margin: 0;"><em>Compliance issues</em></p>
+                    <p style="font-size: 0.9em; color: #742a2a; margin: 0;"><em>Blocking other work</em></p>
+                </div>
+
+                <!-- Quadrant 2: Important but Not Urgent -->
+                <div style="background: linear-gradient(135deg, #feebc8, #f6ad55); padding: 20px; border-radius: 15px; border: 3px solid #dd6b20; display: flex; flex-direction: column; justify-content: center; text-align: center;">
+                    <h3 style="color: #744210; margin: 0 0 10px 0; font-size: 1.3em;">📅 SCHEDULE</h3>
+                    <h4 style="color: #744210; margin: 0 0 15px 0;">Important + Not Urgent</h4>
+                    <p style="font-size: 0.9em; color: #744210; margin: 0;"><em>Strategic planning</em></p>
+                    <p style="font-size: 0.9em; color: #744210; margin: 0;"><em>Quality improvements</em></p>
+                    <p style="font-size: 0.9em; color: #744210; margin: 0;"><em>Long-term benefits</em></p>
+                </div>
+
+                <!-- Quadrant 3: Not Important but Urgent -->
+                <div style="background: linear-gradient(135deg, #e6fffa, #81e6d9); padding: 20px; border-radius: 15px; border: 3px solid #38b2ac; display: flex; flex-direction: column; justify-content: center; text-align: center;">
+                    <h3 style="color: #234e52; margin: 0 0 10px 0; font-size: 1.3em;">👥 DELEGATE</h3>
+                    <h4 style="color: #234e52; margin: 0 0 15px 0;">Not Important + Urgent</h4>
+                    <p style="font-size: 0.9em; color: #234e52; margin: 0;"><em>Operational tasks</em></p>
+                    <p style="font-size: 0.9em; color: #234e52; margin: 0;"><em>Quick fixes</em></p>
+                    <p style="font-size: 0.9em; color: #234e52; margin: 0;"><em>Administrative items</em></p>
+                </div>
+
+                <!-- Quadrant 4: Not Important and Not Urgent -->
+                <div style="background: linear-gradient(135deg, #f7fafc, #e2e8f0); padding: 20px; border-radius: 15px; border: 3px solid #a0aec0; display: flex; flex-direction: column; justify-content: center; text-align: center;">
+                    <h3 style="color: #4a5568; margin: 0 0 10px 0; font-size: 1.3em;">🗑️ ELIMINATE</h3>
+                    <h4 style="color: #4a5568; margin: 0 0 15px 0;">Not Important + Not Urgent</h4>
+                    <p style="font-size: 0.9em; color: #4a5568; margin: 0;"><em>Nice-to-have features</em></p>
+                    <p style="font-size: 0.9em; color: #4a5568; margin: 0;"><em>Time wasters</em></p>
+                    <p style="font-size: 0.9em; color: #4a5568; margin: 0;"><em>Low-value activities</em></p>
+                </div>
+            </div>
+
+            <div class="summary-box">
+                <h3>📋 Working Group Task:</h3>
+                <p><strong>Step 1:</strong> List all your pain points</p>
+                <p><strong>Step 2:</strong> Plot each pain point on this matrix using the criteria below</p>
+                <p><strong>Step 3:</strong> Focus your research on "DO FIRST" items, plan "SCHEDULE" items</p>
+            </div>
+
+            <h3>📏 Evaluation Criteria:</h3>
+            <ul>
+                <li><strong>Important:</strong> High stakeholder impact, frequent occurrence, safety/regulatory implications</li>
+                <li><strong>Urgent:</strong> Causing current problems, blocking other work, time-sensitive deadlines</li>
+            </ul>
+        </div>
+
+        <!-- Slide 3: Agency Pain Points -->
+        <div class="slide">
+            <h1>🏢 Agency Pain Points</h1>
+            <h3>Working Group Lead: Julie Veilleux</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pain Point</th>
+                        <th>Key Questions</th>
+                        <th>Priority</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Format for standards (SOP for SOPs)</td>
+                        <td>What specific template elements are missing?</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Legal process involvement boundaries</td>
+                        <td>Where should agency role end and attorney role begin?</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Client availability expectations</td>
+                        <td>Define reasonable response times/communication standards?</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Industry contract request template</td>
+                        <td>Should this be standardized across all agencies?</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Ethics vs. business practice separation</td>
+                        <td>How do we categorize standards going forward?</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Ethics violation definitions</td>
+                        <td>Need clear enforcement criteria?</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="summary-box">
+                <h3>🎯 Working Group Task: Use Eisenhower Matrix to prioritize these pain points</h3>
+                <p>Agency pain points center on creating the foundational framework that all other stakeholder groups will use.</p>
+            </div>
+
+            <h3>🔍 Additional Research Questions for Agency Working Group:</h3>
+            <ul>
+                <li>Are there pain points specific to different agency sizes (boutique vs. large)?</li>
+                <li>What about agencies that specialize (donor-only, surrogacy-only, international)?</li>
+                <li>How do technology/data management issues affect agencies differently?</li>
+                <li>What geographic/regulatory variations create the most challenges?</li>
+            </ul>
+        </div>
+
+        <!-- Slide 4: Legal & Mental Health -->
+        <div class="slide">
+            <h1>⚖️ Legal & 🧠 Mental Health Pain Points</h1>
+            
+            <h2>⚖️ Legal (Leads: Stephanie Caballero, Erin O'Kane)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pain Point</th>
+                        <th>Key Impact</th>
+                        <th>Priority</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Information requirements for GC contracts</td>
+                        <td>Contract revision cycles & efficiency</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Independent surrogacy escrow encouragement</td>
+                        <td>Client financial protection</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>🔍 Additional Research Questions - Legal:</h3>
+            <ul>
+                <li>How do attorney pain points differ between high-volume vs. occasional ART practitioners?</li>
+                <li>What about attorneys who represent multiple parties vs. single-party representation?</li>
+            </ul>
+
+            <h2>🧠 Mental Health (Leads: Melanie Mikkelsen, Nicole Adams)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pain Point</th>
+                        <th>Key Impact</th>
+                        <th>Priority</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>MHP role in ongoing journey</td>
+                        <td>Professional boundary clarity</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Routine check-in requirements</td>
+                        <td>Ongoing support structure</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Failed assessment re-testing</td>
+                        <td>Quality control & consistency</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Grief support obligations</td>
+                        <td>Industry-wide support standards</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>🔍 Additional Research Questions - Mental Health:</h3>
+            <ul>
+                <li>Are we missing pain points from MHPs who work primarily with clinics vs. agencies?</li>
+                <li>What about ongoing therapy providers vs. assessment-only providers?</li>
+            </ul>
+        </div>
+
+        <!-- Slide 5: Stakeholder Voice Pain Points -->
+        <div class="slide">
+            <h1>👥 IP/Surrogate/Donor Conceived Pain Points</h1>
+            <h3>Working Group Lead: Portia Zwicker (+ representatives TBD)</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pain Point</th>
+                        <th>Stakeholder Impact</th>
+                        <th>Priority</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Record access after agency closure</td>
+                        <td>Data preservation & access rights</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Standardized education requirements</td>
+                        <td>Informed consent enhancement</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Ongoing legal representation for surrogates</td>
+                        <td>Advocacy & protection throughout journey</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Minimum agency qualification standards</td>
+                        <td>Quality assurance & protection</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Cost transparency standards</td>
+                        <td>Financial understanding & planning</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Accountability & oversight mechanisms</td>
+                        <td>Industry compliance & enforcement</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="summary-box">
+                <h3>🎯 Working Group Task: Use Eisenhower Matrix to prioritize these pain points</h3>
+                <p>Stakeholder pain points emphasize the need for protection, transparency, and ongoing support throughout the journey.</p>
+            </div>
+        </div>
+
+        <!-- Slide 6: Other Stakeholders -->
+        <div class="slide">
+            <h1>🤝 Additional Stakeholder Pain Points</h1>
+            
+            <h2>🤝 Concierge (Leads: Marissa Wanigatunga, Molly Corcoran)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pain Point</th>
+                        <th>Priority</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Liability in surrogacy journeys</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Business Associate Agreements</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>💰 Escrow (Leads: Adam Winder, Sonia Stewart)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pain Point</th>
+                        <th>Priority</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Minimum deposit amount standards</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>🛡️ Insurance (Leads: Virginia Hart, Page Tofighi)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pain Point</th>
+                        <th>Priority</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Professional liability/claim filing protocols</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Surrogate insurance timing</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>🔍 Cross-Cutting Research Questions:</h3>
+            <ul>
+                <li><strong>International Considerations:</strong> How do these pain points affect international journeys differently?</li>
+                <li><strong>Cost Impact:</strong> What's the financial impact of each pain point on journey costs?</li>
+                <li><strong>Timeline Impact:</strong> Which pain points cause the most journey delays?</li>
+                <li><strong>Worst-Case Scenarios:</strong> What happens when these pain points aren't addressed?</li>
+            </ul>
+        </div>
+
+        <!-- Slide 7: Priority Analysis -->
+        <div class="slide">
+            <h1>📊 Pain Points Analysis Summary</h1>
+            
+            <div style="display: flex; justify-content: space-around; margin: 30px 0;">
+                <div class="summary-box" style="width: 45%;">
+                    <h3>📋 Total Pain Points Identified</h3>
+                    <div class="highlight-stat">35+</div>
+                    <p>Across 7 stakeholder categories</p>
+                </div>
+                <div class="summary-box" style="width: 45%;">
+                    <h3>👥 Working Groups Formed</h3>
+                    <div class="highlight-stat">7</div>
+                    <p>Each will prioritize using Eisenhower Matrix</p>
+                </div>
+            </div>
+
+            <h2>🎯 Board Priority Alignment</h2>
+            <div class="summary-box">
+                <h3>Adrienne's Note from July 17th Meeting:</h3>
+                <p style="font-style: italic;">"I do think those of you that are in the working groups for <strong>attorneys and escrow</strong>, those are likely to be board priorities as far as the standards that are created."</p>
+            </div>
+
+            <h2>📊 Pain Points by Stakeholder Category:</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Stakeholder Group</th>
+                        <th>Pain Points Identified</th>
+                        <th>Working Group Leads</th>
+                        <th>Priority Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>🏢 Agency</td>
+                        <td>6 pain points</td>
+                        <td>Julie Veilleux</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD via Eisenhower Matrix</td>
+                    </tr>
+                    <tr>
+                        <td>⚖️ Legal</td>
+                        <td>2 pain points</td>
+                        <td>Stephanie Caballero, Erin O'Kane</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD via Eisenhower Matrix</td>
+                    </tr>
+                    <tr>
+                        <td>🧠 Mental Health</td>
+                        <td>4 pain points</td>
+                        <td>Melanie Mikkelsen, Nicole Adams</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD via Eisenhower Matrix</td>
+                    </tr>
+                    <tr>
+                        <td>👥 IP/Surrogate/Donor</td>
+                        <td>6 pain points</td>
+                        <td>Portia Zwicker + TBD</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD via Eisenhower Matrix</td>
+                    </tr>
+                    <tr>
+                        <td>🤝 Concierge</td>
+                        <td>2 pain points</td>
+                        <td>Marissa Wanigatunga, Molly Corcoran</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD via Eisenhower Matrix</td>
+                    </tr>
+                    <tr>
+                        <td>💰 Escrow</td>
+                        <td>1 pain point</td>
+                        <td>Adam Winder, Sonia Stewart</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD via Eisenhower Matrix</td>
+                    </tr>
+                    <tr>
+                        <td>🛡️ Insurance</td>
+                        <td>2 pain points</td>
+                        <td>Virginia Hart, Page Tofighi</td>
+                        <td style="background: #f7fafc; text-align: center; font-style: italic;">TBD via Eisenhower Matrix</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>🔄 Next Step: Each Working Group Will Return With:</h3>
+            <ul>
+                <li>🎯 Prioritized pain points using Eisenhower Matrix</li>
+                <li>📊 Evidence assessment for top priority items</li>
+                <li>🔍 Any additional pain points discovered</li>
+                <li>📅 Recommended timeline for addressing their priorities</li>
+            </ul>
+        </div>
+
+        <!-- Slide 8: Next Steps -->
+        <div class="slide">
+            <h1>🚀 Next Steps & Working Group Assignments</h1>
+            
+            <h2>📋 Immediate Committee Decisions Needed:</h2>
+            <ul>
+                <li>✅ Approve pain points analysis framework</li>
+                <li>👥 Confirm working group leads and team formation process</li>
+                <li>📊 Assign Eisenhower Matrix prioritization exercise to each working group</li>
+                <li>📅 Approve timeline for November 1st board package</li>
+            </ul>
+
+            <h2>🎯 Working Group Assignments (Next 30 Days):</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Working Group</th>
+                        <th>Immediate Tasks</th>
+                        <th>September Deliverable</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>All Groups</strong></td>
+                        <td>Form 3-5 member teams, complete Eisenhower Matrix</td>
+                        <td>Prioritized pain point list</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Agency</strong></td>
+                        <td>Research SOP standardization, legal boundaries</td>
+                        <td>Evidence assessment + additional pain points</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Legal/Escrow</strong></td>
+                        <td>Focus on board priorities (per Adrienne's note)</td>
+                        <td>Detailed analysis for top 2-3 issues</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mental Health</strong></td>
+                        <td>Review ASRM alignment, boundary issues</td>
+                        <td>Standards vs. guidelines recommendations</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Stakeholder Voice</strong></td>
+                        <td>Recruit IP/Donor-conceived representatives</td>
+                        <td>Expanded team + initial priority assessment</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>📅 Committee Review Timeline:</h2>
+            <ul>
+                <li><strong>September Committee Meeting:</strong> Review all working group progress, identify gaps</li>
+                <li><strong>October Committee Meeting:</strong> Final package review and approval</li>
+                <li><strong>November 1st:</strong> Submit complete board package</li>
+            </ul>
+
+            <h2>🎯 Success Criteria:</h2>
+            <ul>
+                <li>📚 Evidence-based prioritization (not just opinion)</li>
+                <li>🤝 Stakeholder input from working groups</li>
+                <li>📋 Complete board package with implementation roadmap</li>
+                <li>⚖️ Clear focus on attorney & escrow priorities</li>
+            </ul>
+        </div>
+
+        <!-- NEW SLIDE 8: Process Questions -->
+        <div class="slide">
+            <h1>🔧 Process Questions for Working Groups</h1>
+            
+            <h2>📊 Evidence Requirements:</h2>
+            <ul>
+                <li><strong>Prevalence:</strong> How often does this pain point actually occur?</li>
+                <li><strong>Impact Assessment:</strong> What are the consequences when this issue arises?</li>
+                <li><strong>Current Solutions:</strong> What are organizations currently doing to address this?</li>
+                <li><strong>Best Practices:</strong> Who's handling this well, and how?</li>
+                <li><strong>Cost-Benefit:</strong> What would compliance with a new standard cost vs. benefit?</li>
+            </ul>
+
+            <h2>🎯 Research Standards:</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Question Category</th>
+                        <th>Required Analysis</th>
+                        <th>Expected Output</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Root Cause Analysis</td>
+                        <td>Are we addressing symptoms or underlying causes?</td>
+                        <td>Problem statement with evidence</td>
+                    </tr>
+                    <tr>
+                        <td>Implementation Feasibility</td>
+                        <td>Industry-wide coordination vs. individual changes?</td>
+                        <td>Implementation difficulty assessment</td>
+                    </tr>
+                    <tr>
+                        <td>Standards vs. Guidelines</td>
+                        <td>Mandatory requirements vs. recommendations?</td>
+                        <td>Classification recommendation</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>⚖️ Committee Review Criteria:</h2>
+            <ul>
+                <li><strong>Evidence Quality:</strong> Rate each pain point as high/medium/low evidence</li>
+                <li><strong>Solution Complexity:</strong> Simple clarification vs. new frameworks needed</li>
+                <li><strong>Stakeholder Buy-in:</strong> Assess likely resistance to potential solutions</li>
+                <li><strong>SEEDS Authority:</strong> Is this within our organization's scope?</li>
+            </ul>
+        </div>
+
+        <!-- NEW SLIDE 9: Identified Gaps -->
+        <div class="slide">
+            <h1>🔍 Identified Gaps & Missing Perspectives</h1>
+            
+            <h2>🚨 Notable Missing Stakeholder Voices:</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Missing Stakeholder</th>
+                        <th>Potential Pain Points</th>
+                        <th>Recommended Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Medical/Clinical Professionals</strong></td>
+                        <td>IVF clinic communication, medical clearance protocols</td>
+                        <td>Invite RE/clinic representation</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Donor-Conceived Community</strong></td>
+                        <td>Information access, sibling contact, medical updates</td>
+                        <td>Recruit individual representatives</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Failed Journey Participants</strong></td>
+                        <td>What contributed to journey failures?</td>
+                        <td>Survey/interview past participants</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>📍 Geographic & Regulatory Gaps:</h2>
+            <ul>
+                <li><strong>State Law Variations:</strong> How do varying state laws create pain points?</li>
+                <li><strong>Interstate Journeys:</strong> Complications crossing state lines?</li>
+                <li><strong>International Considerations:</strong> Unique challenges for international IPs?</li>
+            </ul>
+
+            <h2>💻 Technology & Data Gaps:</h2>
+            <ul>
+                <li><strong>Electronic Health Records:</strong> Sharing protocols between providers?</li>
+                <li><strong>Data Security:</strong> Standards across platforms and organizations?</li>
+                <li><strong>Communication Platforms:</strong> Standardization of journey communication?</li>
+            </ul>
+
+        <!-- NEW SLIDE 10: Project Timeline - Gantt Chart -->
+        <div class="slide">
+            <h1>📅 Project Timeline: Comprehensive Board Package by November 1st</h1>
+            
+            <div class="summary-box">
+                <h3>🎯 Target: Complete Board Package by November 1, 2025</h3>
+                <p><strong>Package Contents:</strong> (1) Standard Development Process, (2) Standard Creation SOP, (3) Working Group Pain Point Analysis with Priorities & Timelines</p>
+            </div>
+
+            <!-- Gantt Chart -->
+            <div style="margin: 30px 0;">
+                <table style="width: 100%; font-size: 0.8em;">
+                    <thead>
+                        <tr>
+                            <th style="width: 30%;">Phase / Milestone</th>
+                            <th style="width: 10%;">Duration</th>
+                            <th style="width: 12%;">Aug</th>
+                            <th style="width: 12%;">Sep</th>
+                            <th style="width: 12%;">Oct</th>
+                            <th style="width: 12%;">Nov</th>
+                            <th style="width: 12%;">Key Deliverables</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Committee Framework Development</strong></td>
+                            <td>3 weeks</td>
+                            <td style="background: linear-gradient(90deg, #667eea 0%, #667eea 100%); color: white; text-align: center; font-size: 0.8em;">███</td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td>SOP + Process documents draft</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Working Group Formation & Eisenhower Matrix</strong></td>
+                            <td>2 weeks</td>
+                            <td style="background: linear-gradient(90deg, transparent 75%, #764ba2 75%); color: white; text-align: center; font-size: 0.8em;">█</td>
+                            <td style="background: linear-gradient(90deg, #764ba2 0%, #764ba2 25%); color: white; text-align: center; font-size: 0.8em;">█</td>
+                            <td></td>
+                            <td></td>
+                            <td>Teams formed, pain points prioritized</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Working Group Research & Analysis</strong></td>
+                            <td>5 weeks</td>
+                            <td></td>
+                            <td style="background: linear-gradient(90deg, transparent 25%, #48bb78 25%, #48bb78 100%); color: white; text-align: center; font-size: 0.8em;">███</td>
+                            <td style="background: linear-gradient(90deg, #48bb78 0%, #48bb78 50%); color: white; text-align: center; font-size: 0.8em;">██</td>
+                            <td></td>
+                            <td>Evidence gathering, additional pain points</td>
+                        </tr>
+                        <tr>
+                            <td><strong>September Committee Review Meeting</strong></td>
+                            <td>1 week</td>
+                            <td></td>
+                            <td style="background: linear-gradient(90deg, transparent 75%, #e53e3e 75%); color: white; text-align: center; font-size: 0.8em;">█</td>
+                            <td></td>
+                            <td></td>
+                            <td>Review working group progress</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Working Group Final Analysis</strong></td>
+                            <td>3 weeks</td>
+                            <td></td>
+                            <td></td>
+                            <td style="background: linear-gradient(90deg, #ed8936 0%, #ed8936 75%); color: white; text-align: center; font-size: 0.8em;">███</td>
+                            <td></td>
+                            <td>Timelines, working order finalized</td>
+                        </tr>
+                        <tr>
+                            <td><strong>October Committee Review Meeting</strong></td>
+                            <td>1 week</td>
+                            <td></td>
+                            <td></td>
+                            <td style="background: linear-gradient(90deg, transparent 75%, #9f7aea 75%); color: white; text-align: center; font-size: 0.8em;">█</td>
+                            <td></td>
+                            <td>Final package review & approval</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Board Package Preparation</strong></td>
+                            <td>1 week</td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td style="background: linear-gradient(90deg, #38b2ac 0%, #38b2ac 25%); color: white; text-align: center; font-size: 0.8em;">█</td>
+                            <td>Final document compilation</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Board Submission (November 1st)</strong></td>
+                            <td>Target</td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td style="background: linear-gradient(90deg, transparent 25%, #e53e3e 25%, #e53e3e 50%); color: white; text-align: center; font-size: 0.8em;">█</td>
+                            <td>Complete package delivered</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>📦 Complete Board Package Contents:</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Document</th>
+                        <th>Purpose</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. Standard Development Process Overview</strong></td>
+                        <td>Framework for "how a suggestion becomes a standard"</td>
+                        <td style="background: #feebc8; text-align: center;">Draft</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. Standard Creation SOP</strong></td>
+                        <td>Detailed protocol for standard development</td>
+                        <td style="background: #feebc8; text-align: center;">Draft</td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. Working Group Pain Point Analysis</strong></td>
+                        <td>Prioritized list with Eisenhower Matrix results</td>
+                        <td style="background: #fed7d7; text-align: center;">Pending</td>
+                    </tr>
+                    <tr>
+                        <td><strong>4. Additional Pain Points Identified</strong></td>
+                        <td>New issues discovered during research</td>
+                        <td style="background: #fed7d7; text-align: center;">Pending</td>
+                    </tr>
+                    <tr>
+                        <td><strong>5. Implementation Timeline</strong></td>
+                        <td>Working order and schedule for standard development</td>
+                        <td style="background: #fed7d7; text-align: center;">Pending</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>🎯 Committee Meeting Focus:</h2>
+            <ul>
+                <li><strong>September Meeting:</strong> Review working group research progress, identify gaps, course correct</li>
+                <li><strong>October Meeting:</strong> Final package review, ensure completeness, approve for board submission</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="navigation">
+        <button class="nav-btn" onclick="previousSlide()">← Previous</button>
+        <button class="nav-btn" onclick="nextSlide()">Next →</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        
+        document.getElementById('total-slides').textContent = totalSlides;
+
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (n + totalSlides) % totalSlides;
+            slides[currentSlide].classList.add('active');
+            document.getElementById('current-slide').textContent = currentSlide + 1;
+        }
+
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+
+        function previousSlide() {
+            showSlide(currentSlide - 1);
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                previousSlide();
+            }
+        });
+    </script>
+</body>
+</html>
